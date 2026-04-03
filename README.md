@@ -12,6 +12,8 @@
 | 等待输入 (`Notification: idle_prompt`) | Ping.aiff（系统音） | Claude 空闲等你回复 |
 | 会话结束 (`SessionEnd`) | 江湖再会！.mp3 | 退出 Claude Code |
 
+[预览视频体验一下](./preview/preview.mov)
+
 ## 音效来源
 
 `resources/` 目录下的音效均来自经典港片《英雄本色》和《赌神》系列，版权归原著作权人所有，**仅供个人娱乐使用，请勿用于商业用途**。
